@@ -32,7 +32,7 @@ This function will automatically check for valid commands to send out.
 });
 ```
 
-### Sending data (Required)
+## Sending data (Required)
 This is to send the information to the AI to process.
 
 ```js
