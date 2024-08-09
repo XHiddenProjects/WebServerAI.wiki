@@ -6,7 +6,7 @@ To load the software use this function
 {WebServerAI_Obj}.load();
 ```
 
-## Submitting Data(Required)
+## Submitting Data (Required)
 This will submit data to the AI
 
 ```js
