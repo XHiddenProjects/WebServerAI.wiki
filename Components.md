@@ -252,7 +252,7 @@ e.lookup(arr, index);
    * @returns {RegExpMatchArray|null}
    */
 e.cmdLine(eventPattern, str , callback=null);
-``
+```
 
 ## Utils
 
