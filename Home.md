@@ -15,4 +15,24 @@ WebServerAI is an innovative project that integrates advanced tools such as CTE 
 * Multi-language software - Allows translations based on browser language.
 * CTE (Cursor-Targeting Element) Allows you to hover and select a specific target and get the full element path.
 
-![CTE Example](https://github.com/XHiddenProjects/WebServerAI/raw/master/extras/cte-hover.png?raw=true)
+## CTE
+CTE (_Cursor-Targeting Element_) Allows you to hover and select a specific target and get the full element path.
+
+For example:
+```html
+<html>
+  <head>
+  <title>Test</title>
+  </head>
+  <body>
+    <p id="para">This is a paragraph</p>
+  </body>
+</html>
+```
+On hover, you will get something like this:
+
+![CTE-Hover](https://github.com/XHiddenProjects/WebServerAI/blob/master/extras/cte-hover.png?raw=true)
+
+If you hold `CTRL+Click` you'll get something like this:
+
+![CTE-Click](https://github.com/XHiddenProjects/WebServerAI/blob/master/extras/cte-click.png?raw=true)
