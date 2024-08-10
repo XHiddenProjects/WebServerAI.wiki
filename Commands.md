@@ -1,5 +1,3 @@
-## WebServerAI commands
-
 Here are some commands you can enter inside the AI, but must always start with `wsa`
 
 * Clear - _Clears the history number of the panel or all history_
