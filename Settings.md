@@ -6,7 +6,6 @@
 |    AI    | Updated | "Date last updated" | String | Sets the last updated date |
 |    AI    | blockWords | [] | String[] | Filters out blocked words |
 |    AI    | blockDomains | [] | String[] | Filters out blocked domains |
-|    AI    | blockDomains | [] | String[] | Filters out blocked domains |
 |    AI    | search.language | "auto" | String | Uses users search language |
 
 ## PreviewBox Setting
