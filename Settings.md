@@ -18,7 +18,7 @@
 ## Python Setting
 | Category | Name | Value | Type | Description |
 | -------- | ---- | ----- | ---- | ----------- |
-| pythonConfig | execPath  | "C:\xampp\htdocs\WebServerAI\.venv\Scripts\python.exe" | String | Sets to the Python execution file |
+| pythonConfig | execPath  | "C:\xampp\htdocs\WebServerAI\\.venv\Scripts\python.exe" | String | Sets to the Python execution file |
 
 ## User Setting
 | Category | Name | Value | Type | Description |
