@@ -160,3 +160,9 @@ if(window.WebServerAI!==undefined){ // Check if WebServerAI is active
 </tr>
 </tbody>
 </table></markdown-accessiblity-table>
+
+## Configuring Python
+
+1. To Configure Python you must be able to find the `.../python.exe` compiler and copy the file path
+2. Go to the _settings.json_ in the *data* folder and change the [`pythonConfig->execPath`](https://github.com/XHiddenProjects/WebServerAI/wiki/Settings#python-setting) and replace _"&lt;Enter Python Compiler Here&gt;"_ with the correct format of your execution path.
+3. Now go to every Python file and replace _"&lt;Enter Python Compiler Here&gt;"_ on `line 1` with the compiler path.
