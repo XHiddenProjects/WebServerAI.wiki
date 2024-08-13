@@ -40,7 +40,7 @@ e.request(window.location.origin+'/WebServerAI/libs/ai_script_data.php?'+encodeU
 ```
 
 ## Receiving Data
-To receive data use this code. This goes into the same function after the [Saving Data](https://github.com/XHiddenProjects/WebServerAI/wiki#saving-data)
+To receive data use this code. This goes into the same function after the [Saving Data](https://github.com/XHiddenProjects/WebServerAI/wiki/Python-Applications#saving-data)
 ```js
 const API = e.request(window.location.origin+'/WebServerAI/scripts/{app_file.py}',true);
 return API;
