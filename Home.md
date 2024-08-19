@@ -36,3 +36,8 @@ On hover, you will get something like this:
 If you hold `CTRL+Click` you'll get something like this:
 
 ![CTE-Click](https://github.com/XHiddenProjects/WebServerAI/blob/master/extras/cte-click.png?raw=true)
+
+## Diagram
+Here is a diagram of how the AI works
+
+![WebServerAI - Diagram](https://github.com/XHiddenProjects/WebServerAI/blob/master/extras/AI%20Structure.png?raw=true)
