@@ -25,9 +25,9 @@ console.log(Security.validate('127.0.0.1',Security.FILTER_VALIDATE_IP)); //Retur
 
 **Functions:**
 
-**validate **- Returns validated string/int/float/boolean
+**validate** - Returns validated string/int/float/boolean
 
-**sanitize **- Returns sanitized string/int/float/boolean
+**sanitize** - Returns sanitized string/int/float/boolean
 
 **Validate Filters:**
 <markdown-accessiblity-table data-catalyst=""><table>
