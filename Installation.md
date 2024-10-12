@@ -141,7 +141,7 @@ if(window.WebServerAI!==undefined){ // Check if WebServerAI is active
 <td>ui.language</td>
 <td><em>String</em></td>
 <td><code>Browsers language</code></td>
-<td><a href="#available-languages"><code>Available language support</code></a></td>
+<td><a href="https://github.com/XHiddenProjects/WebServerAI/wiki/Languages#available-languages"><code>Available language support</code></a></td>
 <td>Sets the UI to a specified language</td>
 </tr>
 <tr>
